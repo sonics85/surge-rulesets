@@ -1,6 +1,6 @@
 # RU ASN prefixes (auto-generated; DO NOT EDIT)
 # Source: mrixs/ru_asn_prefixes (RIPE NCC, daily refresh)
-# Generated: 2026-12-20T09:36:46Z
+# Generated: 2026-12-21T10:57:37Z
 
 IP-CIDR,2.16.20.0/23,no-resolve
 IP-CIDR,2.16.53.0/24,no-resolve
@@ -7449,7 +7449,6 @@ IP-CIDR,176.123.192.0/20,no-resolve
 IP-CIDR,176.123.216.0/22,no-resolve
 IP-CIDR,176.124.16.0/22,no-resolve
 IP-CIDR,176.124.20.0/24,no-resolve
-IP-CIDR,176.124.22.0/24,no-resolve
 IP-CIDR,176.124.24.0/22,no-resolve
 IP-CIDR,176.124.28.0/23,no-resolve
 IP-CIDR,176.124.31.0/24,no-resolve
@@ -11544,8 +11543,7 @@ IP-CIDR,195.211.160.0/22,no-resolve
 IP-CIDR,195.211.166.0/23,no-resolve
 IP-CIDR,195.211.192.0/21,no-resolve
 IP-CIDR,195.211.204.0/22,no-resolve
-IP-CIDR,195.211.216.0/23,no-resolve
-IP-CIDR,195.211.219.0/24,no-resolve
+IP-CIDR,195.211.216.0/22,no-resolve
 IP-CIDR,195.211.232.0/21,no-resolve
 IP-CIDR,195.211.244.0/22,no-resolve
 IP-CIDR,195.211.248.0/23,no-resolve
