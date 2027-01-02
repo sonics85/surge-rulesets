@@ -1,6 +1,6 @@
 # RU ASN prefixes (auto-generated; DO NOT EDIT)
 # Source: mrixs/ru_asn_prefixes (RIPE NCC, daily refresh)
-# Generated: 2027-01-01T11:33:39Z
+# Generated: 2027-01-02T10:39:19Z
 
 IP-CIDR,2.16.20.0/23,no-resolve
 IP-CIDR,2.16.53.0/24,no-resolve
@@ -4722,6 +4722,7 @@ IP-CIDR,91.226.116.0/24,no-resolve
 IP-CIDR,91.226.120.0/22,no-resolve
 IP-CIDR,91.226.128.0/21,no-resolve
 IP-CIDR,91.226.136.0/23,no-resolve
+IP-CIDR,91.226.138.0/24,no-resolve
 IP-CIDR,91.226.140.0/22,no-resolve
 IP-CIDR,91.226.148.0/22,no-resolve
 IP-CIDR,91.226.152.0/22,no-resolve
@@ -6893,7 +6894,8 @@ IP-CIDR,147.45.12.0/24,no-resolve
 IP-CIDR,147.45.14.0/23,no-resolve
 IP-CIDR,147.45.18.0/23,no-resolve
 IP-CIDR,147.45.20.0/22,no-resolve
-IP-CIDR,147.45.24.0/24,no-resolve
+IP-CIDR,147.45.24.0/23,no-resolve
+IP-CIDR,147.45.26.0/24,no-resolve
 IP-CIDR,147.45.32.0/22,no-resolve
 IP-CIDR,147.45.36.0/24,no-resolve
 IP-CIDR,147.45.39.0/24,no-resolve
@@ -9798,7 +9800,6 @@ IP-CIDR,193.35.100.0/24,no-resolve
 IP-CIDR,193.36.35.0/24,no-resolve
 IP-CIDR,193.36.41.0/24,no-resolve
 IP-CIDR,193.37.36.0/24,no-resolve
-IP-CIDR,193.37.69.0/24,no-resolve
 IP-CIDR,193.37.134.0/24,no-resolve
 IP-CIDR,193.37.137.0/24,no-resolve
 IP-CIDR,193.37.141.0/24,no-resolve
@@ -14039,7 +14040,6 @@ IP-CIDR6,2a11:fb42::/32,no-resolve
 IP-CIDR6,2a11:fb44::/32,no-resolve
 IP-CIDR6,2a11:fb46::/31,no-resolve
 IP-CIDR6,2a11:fc80::/29,no-resolve
-IP-CIDR6,2a12:643::/32,no-resolve
 IP-CIDR6,2a12:647::/32,no-resolve
 IP-CIDR6,2a12:e80::/32,no-resolve
 IP-CIDR6,2a12:e82::/31,no-resolve
